@@ -17,7 +17,7 @@ export async function generateQuestions(query: string) {
     const config = {
       method: 'post',
       maxBodyLength: Infinity,
-      url: `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=${GEMINI_API_KEY}`,
+      url: `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`,
       headers: { 
         'Content-Type': 'application/json'
       }, 

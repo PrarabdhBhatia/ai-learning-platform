@@ -1,0 +1,26 @@
+
+services:
+  api:
+    build:
+      context: ./node-backend
+      dockerfile: Dockerfile.dev
+    ports: ["4000:4000"]
+    env_file:
+      - node-backend/.env
+    volumes:
+      - ./node-backend:/srv
+      - /srv/node_modules
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports: ["3000:3000"]
+    env_file:
+      - .env
+    environment:
+      - NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL}
+    volumes:
+      - .:/app
+      - /app/node_modules
+    depends_on: [api]
