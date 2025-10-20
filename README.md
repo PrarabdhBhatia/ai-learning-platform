@@ -1,5 +1,15 @@
 # **AI Learning Platform**
 
+### **Using the Docker setup**
+
+1. In terminal, run git clone https://github.com/PrarabdhBhatia/ai-learning-platform
+2. Run cp .env.example .env
+3. Run cp node-backend/.env.example node-backend/.env
+4. Compose - docker compose -f docker-compose.dev.yml up --build
+5. Access local port 3000
+
+
+
 ### **Table of Contents**
 1. [Project Overview](#project-overview)
 2. [Key Features](#key-features)
